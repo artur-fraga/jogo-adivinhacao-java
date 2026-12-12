@@ -29,7 +29,11 @@ public class JogoAdivinha {
 
         System.out.println(" ");
         System.out.println("ACERTOU! O número secreto é " + num);
-        System.out.println("Foram necessárias " + tentativas + " tentativas.");
+        if (tentativas == 1){
+            System.out.println("Foi necessário " + tentativas + " tentativa.");
+        } else {
+            System.out.println("Foram necessárias " + tentativas + " tentativas.");
+        }
         
         entrada.close();
         
